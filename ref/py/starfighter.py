@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # ref/py/starfighter.py: Bit-exact Python 3 reference port of om/starfighter.om.
 import gfx_common as G
 

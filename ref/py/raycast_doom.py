@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # ref/py/raycast_doom.py: Bit-exact Python 3 reference port of om/raycast_doom.om.
 import gfx_common as G
 

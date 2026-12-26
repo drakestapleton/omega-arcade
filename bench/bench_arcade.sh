@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # bench/bench_arcade.sh: Reproducible Spark AArch64 build, 10-check security gate,
 # bit-exact 300-frame parity check, and paired interleaved H2H FPS + VmHWM benchmark.
 set -euo pipefail

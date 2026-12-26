@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # ref/py/blocks_puzzle.py: Bit-exact Python 3 reference port of om/blocks_puzzle.om.
 import gfx_common as G
 

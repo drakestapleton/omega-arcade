@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MIT
 // ref/node/raycast_doom.js: Bit-exact Node.js reference port of om/raycast_doom.om.
 'use strict';
 const G = require('./gfx_common');

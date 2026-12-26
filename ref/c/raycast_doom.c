@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0 */
+/* SPDX-License-Identifier: MIT */
 /* ref/c/raycast_doom.c: Bit-exact C11 reference port of om/raycast_doom.om. */
 #include "gfx_common.h"
 

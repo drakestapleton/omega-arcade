@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MIT
 // ref/node/blocks_puzzle.js: Bit-exact Node.js reference port of om/blocks_puzzle.om.
 'use strict';
 const G = require('./gfx_common');

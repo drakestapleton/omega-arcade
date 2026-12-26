@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # Builds Pure-Omega omega-arcade engines on Linux AArch64 (Spark) or macOS ARM64.
 set -euo pipefail
 

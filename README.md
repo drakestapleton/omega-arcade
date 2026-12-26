@@ -118,4 +118,4 @@ shasum -a 256 -c docs/evidence/SHA256SUMS.txt
 - `docs/screenshots/` — Crisp `< 80 KB` showcase JPEGs rendered directly from verified Pure-Omega PPM frames.
 - `docs/evidence/` — [`RECEIPT.md`](docs/evidence/RECEIPT.md), [`CWE-CVE-SECURITY-RECEIPT.md`](docs/evidence/CWE-CVE-SECURITY-RECEIPT.md), [`results.json`](docs/evidence/results.json), [`spark_run.log`](docs/evidence/spark_run.log), and [`SHA256SUMS.txt`](docs/evidence/SHA256SUMS.txt).
 - `build.sh` — Dual-target Pure-Omega build script (`a64linux` pinned-SHA `omc` + `a64macos` with `codesign`).
-- `LICENSE` — Apache License 2.0.
+- `LICENSE` — [MIT License](LICENSE).

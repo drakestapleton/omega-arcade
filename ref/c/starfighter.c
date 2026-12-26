@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0 */
+/* SPDX-License-Identifier: MIT */
 /* ref/c/starfighter.c: Bit-exact C11 reference port of om/starfighter.om. */
 #include "gfx_common.h"
 

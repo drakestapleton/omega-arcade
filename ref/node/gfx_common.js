@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: MIT
 // ref/node/gfx_common.js: Bit-exact Node.js reference graphics & SHA-256 matching om/gfx_common.om.
 'use strict';
 const crypto = require('crypto');

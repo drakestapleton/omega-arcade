@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: Apache-2.0
+# SPDX-License-Identifier: MIT
 # ref/py/gfx_common.py: Bit-exact Python 3 reference graphics & SHA-256 matching om/gfx_common.om.
 import hashlib
 import struct

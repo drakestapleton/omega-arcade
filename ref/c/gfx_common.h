@@ -1,4 +1,4 @@
-/* SPDX-License-Identifier: Apache-2.0 */
+/* SPDX-License-Identifier: MIT */
 /* ref/c/gfx_common.h: Bit-exact C11 reference graphics, fixed-point trig,
  * 5x7 font, streaming FIPS 180-4 SHA-256, and CLI harness matching om/gfx_common.om. */
 #ifndef OMEGA_ARCADE_GFX_COMMON_H
